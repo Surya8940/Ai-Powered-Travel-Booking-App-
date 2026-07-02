@@ -1,0 +1,26 @@
+﻿export const Colors = {
+  primary: "#FF6B35",
+  primaryDark: "#E55A28",
+  secondary: "#1A1A2E",
+  background: "#F8F9FA",
+  white: "#FFFFFF",
+  black: "#0D0D0D",
+  gray: "#9CA3AF",
+  grayLight: "#F3F4F6",
+  grayDark: "#4B5563",
+  success: "#22C55E",
+  danger: "#EF4444",
+  warning: "#F59E0B",
+  info: "#3B82F6",
+  text: "#1A1A2E",
+  textSecondary: "#6B7280",
+  border: "#E5E7EB",
+  flight: "#3B82F6",
+  train: "#8B5CF6",
+  bus: "#F59E0B",
+  cab: "#10B981",
+  hotel: "#EC4899",
+  ai: "#FF6B35",
+};
+export const Spacing = { xs: 4, sm: 8, md: 16, lg: 24, xl: 32 };
+export const Radius = { sm: 8, md: 12, lg: 16, xl: 24, full: 999 };

@@ -1,0 +1,612 @@
+{
+  "saved_trips": [
+    {
+      "id": 1777737783622,
+      "destination": "Chennai",
+      "days": 8,
+      "travelerType": "Couple",
+      "tripType": "Culture",
+      "interests": [
+        "Photography",
+        "Temples"
+      ],
+      "budget": "Moderate",
+      "itinerary": {
+        "destination": "Chennai",
+        "days": 8,
+        "traveler": "Couple",
+        "budget": "Moderate",
+        "hotels": [
+          {
+            "name": "Radisson Blu Chennai",
+            "pricePerNight": 4500,
+            "amenities": [
+              "Pool",
+              "Gym",
+              "Restaurant",
+              "WiFi"
+            ]
+          }
+        ],
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "name": "Marina Beach",
+                "description": "Beach walk",
+                "time": "6:00 AM",
+                "duration": "2 hrs",
+                "cost": "Free",
+                "mapQuery": "Marina Beach, Chennai"
+              },
+              {
+                "name": "Kapaleeshwarar Temple",
+                "description": "Famous temple",
+                "time": "10:00 AM",
+                "duration": "2 hrs",
+                "cost": "Free",
+                "mapQuery": "Kapaleeshwarar Temple, Chennai"
+              }
+            ]
+          }
+        ],
+        "tips": [
+          "Stay hydrated",
+          "Respect local culture"
+        ]
+      },
+      "createdAt": "2026-05-02T15:01:33.307Z"
+    },
+    {
+      "id": 1777733563798,
+      "destination": "Bangalore",
+      "days": 10,
+      "travelerType": "Solo",
+      "tripType": "Adventure",
+      "interests": [
+        "Nature",
+        "Wildlife"
+      ],
+      "budget": "Budget",
+      "itinerary": {
+        "destination": "Bangalore",
+        "days": 10,
+        "traveler": "Solo",
+        "budget": "Budget",
+        "hotels": [
+          {
+            "name": "OYO Hotel Bangalore",
+            "pricePerNight": 800,
+            "amenities": [
+              "WiFi",
+              "AC"
+            ]
+          }
+        ],
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "name": "Lalbagh",
+                "description": "Botanical garden",
+                "time": "9:00 AM",
+                "duration": "2 hrs",
+                "cost": "50",
+                "mapQuery": "Lalbagh, Bangalore"
+              },
+              {
+                "name": "Cubbon Park",
+                "description": "Big park",
+                "time": "12:00 PM",
+                "duration": "2 hrs",
+                "cost": "Free",
+                "mapQuery": "Cubbon Park, Bangalore"
+              }
+            ]
+          }
+        ],
+        "tips": [
+          "Use public transport"
+        ]
+      },
+      "createdAt": "2026-05-02T14:52:43.798Z"
+    },
+    {
+      "id": 1777713619799,
+      "destination": "Delhi",
+      "days": 7,
+      "travelerType": "Family",
+      "tripType": "Culture",
+      "interests": [
+        "Temples",
+        "Street Food"
+      ],
+      "budget": "Budget",
+      "itinerary": {
+        "destination": "Delhi",
+        "days": 7,
+        "traveler": "Family",
+        "budget": "Budget",
+        "hotels": [
+          {
+            "name": "Hotel Leela Delhi",
+            "pricePerNight": 1200,
+            "amenities": [
+              "WiFi",
+              "Breakfast"
+            ]
+          }
+        ],
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "name": "Red Fort",
+                "description": "Historic fort",
+                "time": "9:00 AM",
+                "duration": "2 hrs",
+                "cost": "100",
+                "mapQuery": "Red Fort, Delhi"
+              },
+              {
+                "name": "Chandni Chowk",
+                "description": "Busy market",
+                "time": "3:00 PM",
+                "duration": "2 hrs",
+                "cost": "0",
+                "mapQuery": "Chandni Chowk, Delhi"
+              }
+            ]
+          }
+        ],
+        "tips": [
+          "Stay hydrated"
+        ]
+      },
+      "createdAt": "2026-05-02T09:20:19.799Z"
+    },
+    {
+      "id": 1777482465379,
+      "destination": "Kerala",
+      "days": 7,
+      "travelerType": "Family",
+      "tripType": "Relaxation",
+      "interests": [
+        "Nature",
+        "Beaches"
+      ],
+      "budget": "Luxury",
+      "itinerary": {
+        "destination": "Kerala",
+        "days": 7,
+        "traveler": "Family",
+        "budget": "Luxury",
+        "hotels": [
+          {
+            "name": "Taj Malabar",
+            "pricePerNight": 12000,
+            "amenities": [
+              "Pool",
+              "Spa",
+              "Fine Dining",
+              "WiFi"
+            ]
+          }
+        ],
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "name": "Cochin Beach",
+                "description": "Beach fun",
+                "time": "9:00 AM",
+                "duration": "2 hrs",
+                "cost": "100",
+                "mapQuery": "Cochin Beach, Kerala"
+              },
+              {
+                "name": "Fort Kochi",
+                "description": "Historic site",
+                "time": "12:00 PM",
+                "duration": "2 hrs",
+                "cost": "50",
+                "mapQuery": "Fort Kochi, Kerala"
+              }
+            ]
+          }
+        ],
+        "tips": [
+          "Book in advance"
+        ]
+      },
+      "createdAt": "2026-04-29T17:07:45.379Z"
+    }
+  ],
+  "user_profile": {
+    "name": "Surya",
+    "city": "Bengaluru",
+    "styles": [],
+    "onboarded": true,
+    "joinedAt": "2026-04-29T17:06:51.302Z"
+  },
+  "ai-travel-trips-store": {
+    "state": {
+      "aiTrips": [],
+      "bookingCategories": [
+        {
+          "key": "flights",
+          "label": "Flights",
+          "emoji": "✈️",
+          "color": "#3F51B5",
+          "bg": "#EEF0FF",
+          "lastTrip": "Bangalore → Delhi · 04 May 2026",
+          "bookings": [
+            {
+              "id": "1001",
+              "route": "Bangalore → Delhi",
+              "carrier": "IndiGo · 06:00-08:45",
+              "status": "upcoming",
+              "date": "04 May 2026",
+              "time": "06:00",
+              "pnr": "FL0507797",
+              "price": "₹9,028",
+              "seat": "Economy · 2 Travellers",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Surya M",
+                  "gender": "Male",
+                  "age": "25"
+                },
+                {
+                  "name": "Vennila Sl",
+                  "gender": "Female",
+                  "age": "23"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8945088611"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "5684324355"
+              }
+            },
+            {
+              "id": "1002",
+              "route": "Chennai → Bangalore",
+              "carrier": "IndiGo · 06:00-08:45",
+              "status": "cancelled",
+              "date": "04 May 2026",
+              "time": "06:00",
+              "pnr": "FL8602276",
+              "price": "₹9,028",
+              "seat": "Economy · 2 Travellers",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Vennila P",
+                  "gender": "Female",
+                  "age": "29"
+                },
+                {
+                  "name": "Suresh P",
+                  "gender": "Male",
+                  "age": "45"
+                }
+              ],
+              "contact": {
+                "email": "sure@124",
+                "phone": "8945632158"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "8968458654"
+              }
+            },
+            {
+              "id": "1003",
+              "route": "Hyderabad → Delhi",
+              "carrier": "IndiGo · 06:00-08:45",
+              "status": "cancelled",
+              "date": "04 May 2026",
+              "time": "06:00",
+              "pnr": "FL1068921",
+              "price": "₹4,514",
+              "seat": "Economy · 1 Traveller",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Surya P",
+                  "gender": "Male",
+                  "age": "23"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "5968656133"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "865221423512"
+              }
+            },
+            {
+              "id": "1004",
+              "route": "Ahmedabad → Hyderabad",
+              "carrier": "IndiGo · 06:00-08:45",
+              "status": "upcoming",
+              "date": "04 May 2026",
+              "time": "06:00",
+              "pnr": "6E475541",
+              "price": "₹8,598",
+              "seat": "Economy · 2 Travellers",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Surya P",
+                  "gender": "Male",
+                  "age": "25"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8945088611"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "5684324355"
+              }
+            }
+          ]
+        },
+        {
+          "key": "trains",
+          "label": "Trains",
+          "emoji": "🚂",
+          "color": "#7B1FA2",
+          "bg": "#F3E5F5",
+          "lastTrip": "Chennai → Kolkata · 05 May 2026",
+          "bookings": [
+            {
+              "id": "2001",
+              "route": "Chennai → Kolkata",
+              "carrier": "Shatabdi Express · #12007",
+              "status": "cancelled",
+              "date": "05 May 2026",
+              "time": "06:00",
+              "pnr": "TR9302544",
+              "price": "₹1,344",
+              "seat": "CC · 2 Passengers",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Sury P",
+                  "gender": "Male",
+                  "age": "21"
+                },
+                {
+                  "name": "Vennila P",
+                  "gender": "Female",
+                  "age": "26"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8948669131"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "8954523652154"
+              }
+            },
+            {
+              "id": "2002",
+              "route": "Nagpur → Mumbai",
+              "carrier": "Rajdhani Express · #12951",
+              "status": "upcoming",
+              "date": "05 May 2026",
+              "time": "20:00",
+              "pnr": "TR1234567",
+              "price": "₹2,310",
+              "seat": "2A · 1 Passenger",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Surya P",
+                  "gender": "Male",
+                  "age": "25"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8945088611"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "5684324355"
+              }
+            }
+          ]
+        },
+        {
+          "key": "buses",
+          "label": "Buses",
+          "emoji": "🚌",
+          "color": "#E65100",
+          "bg": "#FFF8E1",
+          "lastTrip": "Bangalore → Chennai · 04 May 2026",
+          "bookings": [
+            {
+              "id": "3001",
+              "route": "Pune → Chennai",
+              "carrier": "KSRTC · Non-AC",
+              "status": "cancelled",
+              "date": "04 May 2026",
+              "time": "08:00",
+              "pnr": "BU1508371",
+              "price": "₹399",
+              "seat": "1 seat",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Sury P",
+                  "gender": "Male",
+                  "age": "25"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8945866321"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "552446325421"
+              }
+            },
+            {
+              "id": "3002",
+              "route": "Bangalore → Chennai",
+              "carrier": "SRS Travels · Sleeper",
+              "status": "upcoming",
+              "date": "04 May 2026",
+              "time": "22:00",
+              "pnr": "BU9876543",
+              "price": "₹850",
+              "seat": "1 seat",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Surya P",
+                  "gender": "Male",
+                  "age": "25"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8945088611"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "5684324355"
+              }
+            }
+          ]
+        },
+        {
+          "key": "cabs",
+          "label": "Cabs",
+          "emoji": "🚗",
+          "color": "#2E7D32",
+          "bg": "#E8F5E9",
+          "lastTrip": "Sheshadri Road → Martins Road",
+          "bookings": [
+            {
+              "id": "4001",
+              "route": "Sheshadri Road → Martins Road, Ashokanagar",
+              "carrier": "Auto",
+              "status": "cancelled",
+              "date": "03 May 2026",
+              "time": "Now",
+              "pnr": "CB358998",
+              "price": "₹119",
+              "seat": "1 passenger",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [],
+              "contact": {},
+              "idProof": {}
+            }
+          ]
+        },
+        {
+          "key": "hotels",
+          "label": "Hotels",
+          "emoji": "🛏️",
+          "color": "#C2185B",
+          "bg": "#FCE4EC",
+          "lastTrip": "Goa · 04 May 2026",
+          "bookings": [
+            {
+              "id": "5001",
+              "route": "Goa → Goa",
+              "carrier": "The Leela Palace · 5★",
+              "status": "upcoming",
+              "date": "04 May 2026 - 06 May 2026",
+              "time": "",
+              "pnr": "HO0433473",
+              "price": "₹53,760",
+              "seat": "2 Nights · 2 Rooms · 3 Guests",
+              "actions": [
+                "View Ticket",
+                "Cancel"
+              ],
+              "passengers": [
+                {
+                  "name": "Surya P",
+                  "gender": "Male",
+                  "age": "68"
+                },
+                {
+                  "name": "Sisy L",
+                  "gender": "Female",
+                  "age": "64"
+                },
+                {
+                  "name": "Zjs L",
+                  "gender": "Male",
+                  "age": "25"
+                }
+              ],
+              "contact": {
+                "email": "suryatech8940@gmail.com",
+                "phone": "8965235465"
+              },
+              "idProof": {
+                "type": "Aadhaar",
+                "number": "8652354255642"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "version": 0
+  },
+  "user_feedback": {
+    "rating": 5,
+    "text": "Very good",
+    "date": "2026-04-30T03:26:42.768Z"
+  }
+}
